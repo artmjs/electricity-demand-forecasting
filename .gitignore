@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Logs / caches
+*.log
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Build
+build/
+dist/
+*.egg-info/
+
+# Local secrets
+.env
+.env.*
+
+# Generated data
+data/interim/
+data/features/
+data/processed/
+
+# Generated experiment outputs
+artifacts/
+
+# Keep raw source demand files in version control
+# data/raw/demand/ is intentionally tracked

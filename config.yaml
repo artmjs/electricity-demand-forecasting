@@ -1,0 +1,36 @@
+weather:
+  timezone: GMT
+  source: openmeteo_archive
+  output_dir: data/raw/weather
+  hourly_vars:
+    - temperature_2m
+    - relative_humidity_2m
+    - dew_point_2m
+    - apparent_temperature
+    - cloud_cover
+    - wind_speed_10m
+    - precipitation
+    - surface_pressure
+    - wind_gusts_10m
+    - shortwave_radiation
+
+cities:
+  - city: Amsterdam
+    latitude: 52.37
+    longitude: 4.90
+    population: 921402
+
+  - city: Rotterdam
+    latitude: 51.92
+    longitude: 4.48
+    population: 663900
+
+  - city: Utrecht
+    latitude: 52.09
+    longitude: 5.12
+    population: 367984
+
+  - city: Eindhoven
+    latitude: 51.44
+    longitude: 5.48
+    population: 246443
